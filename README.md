@@ -1,4 +1,4 @@
-# CEFL-Knee: Reproducibility Instructions
+# CEFL-Knee: Federated Knee MRI Diagnosis (Reproducibility)
 
 ## 1. Directory Structure
 
