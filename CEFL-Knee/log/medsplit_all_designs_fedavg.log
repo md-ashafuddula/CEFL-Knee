@@ -1,0 +1,33 @@
+nohup: ignoring input
+[run_all] 15 jobs on GPUs ['0', '1', '2', '3', '0', '1', '2', '3', '0', '1', '2', '3', '0', '1', '2']
+[run_all] cuda:0 START medsplit_FFL-Knee_FedAvg_s42
+[run_all] cuda:1 START medsplit_PFL-Knee_FedAvg_s42
+[run_all] cuda:2 START medsplit_CEFL-Knee_FedAvg_s42[run_all] cuda:3 START medsplit_PFL-KLoRA_FedAvg_s42
+
+[run_all] cuda:0 START medsplit_FedELNet_FedAvg_s42
+[run_all] cuda:1 START medsplit_FFL-Knee_FedAvg_s43
+[run_all] cuda:2 START medsplit_PFL-Knee_FedAvg_s43
+[run_all] cuda:3 START medsplit_CEFL-Knee_FedAvg_s43
+[run_all] cuda:0 START medsplit_PFL-KLoRA_FedAvg_s43
+[run_all] cuda:1 START medsplit_FedELNet_FedAvg_s43
+[run_all] cuda:2 START medsplit_FFL-Knee_FedAvg_s44
+[run_all] cuda:3 START medsplit_PFL-Knee_FedAvg_s44
+[run_all] cuda:0 START medsplit_CEFL-Knee_FedAvg_s44
+[run_all] cuda:1 START medsplit_PFL-KLoRA_FedAvg_s44
+[run_all] cuda:2 START medsplit_FedELNet_FedAvg_s44
+[run_all] cuda:1 DONE medsplit_PFL-KLoRA_FedAvg_s44 rc=0 67 min
+[run_all] cuda:3 DONE medsplit_PFL-KLoRA_FedAvg_s42 rc=0 70 min
+[run_all] cuda:0 DONE medsplit_PFL-KLoRA_FedAvg_s43 rc=0 95 min
+[run_all] cuda:3 DONE medsplit_PFL-Knee_FedAvg_s44 rc=0 106 min
+[run_all] cuda:0 DONE medsplit_FFL-Knee_FedAvg_s42 rc=0 108 min
+[run_all] cuda:2 DONE medsplit_FFL-Knee_FedAvg_s44 rc=0 111 min
+[run_all] cuda:1 DONE medsplit_FFL-Knee_FedAvg_s43 rc=0 113 min
+[run_all] cuda:3 DONE medsplit_CEFL-Knee_FedAvg_s43 rc=0 115 min
+[run_all] cuda:0 DONE medsplit_CEFL-Knee_FedAvg_s44 rc=0 116 min
+[run_all] cuda:1 DONE medsplit_PFL-Knee_FedAvg_s42 rc=0 117 min
+[run_all] cuda:2 DONE medsplit_CEFL-Knee_FedAvg_s42 rc=0 161 min
+[run_all] cuda:2 DONE medsplit_PFL-Knee_FedAvg_s43 rc=0 175 min
+[run_all] cuda:0 DONE medsplit_FedELNet_FedAvg_s42 rc=0 184 min
+[run_all] cuda:2 DONE medsplit_FedELNet_FedAvg_s44 rc=0 205 min
+[run_all] cuda:1 DONE medsplit_FedELNet_FedAvg_s43 rc=0 237 min
+[run_all] finished. failures: none

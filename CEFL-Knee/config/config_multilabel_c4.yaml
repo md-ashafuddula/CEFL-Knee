@@ -1,0 +1,40 @@
+paths: {mrnet_root: /Dataset-List/MRNet-v1.0, 
+  rijeka_root: /Dataset-List/Rijeka_MRNet_form,
+  partition_dir: /Dataset-List/FedLKneePartition/1_1_strat_legacy_iidstrat_fp/iid_acl42,
+  checkpoint_dir: /Dataset-List/FedLKneePartition/1_1_strat_legacy_iidstrat_fp/iid_acl42/checkpoints_c4,
+  results_dir: ./results_C4}
+experiment:
+  seed: 42
+  device: cuda:0
+  tasks: [abnormal, acl, meniscus]
+  task: acl
+  split_strategy: iid
+  run_name: multilabelIID_C4_FedAvg
+federated:
+  num_clients: 4
+  num_rounds: 60
+  local_epochs: 2
+  aggregation: fedavg
+  early_stop_patience: 5
+  client_plane_config:
+    client_0: &id001 [axial, coronal, sagittal]
+    client_1: *id001
+    client_2: *id001
+    client_3: *id001
+  mu: 0.01
+  contrastive_weight: 0.3
+  temperature: 0.5
+  scaffold: {optimizer: sgd, lr: 0.01, momentum: 0.0, weight_decay: 0.0, grad_clip: 0.0, mask_unlabeled_rows: false}
+  fednova: {optimizer: sgd, lr: 0.01, momentum: 0.0, weight_decay: 0.0}
+  fedproto: {lambda_proto: 1.0}
+data: {num_workers: 4, batch_size: 1, mrnet_target_slices: 32,
+  rijeka_target_slices: 32, image_size: 256, mrnet_train_tune_split: 0.85, use_synthetic_planes_for_rijeka: false}
+model:
+  design: cefl_knee
+  dropout: 0.3
+  pretrained: true
+  mask_padded_slices: true
+  lora: {rank: 32, alpha: 64}
+training: {optimizer: adam, lr: 5.0e-05, weight_decay: 1.0e-05, lora_lr_mult: 10.0,
+  use_class_weights: true, pos_weight_cap: 10.0, logit_clamp: 30.0, loss: bce, grad_clip: 1.0}
+logging: {verbose: true, save_best_metric: auc}

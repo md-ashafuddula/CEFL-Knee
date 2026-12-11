@@ -1,0 +1,357 @@
+# packages in environment at /home/C00579118/miniconda3/envs/torc_env:
+#
+# Name                    Version                   Build  Channel
+_libgcc_mutex             0.1                        main  
+_openmp_mutex             5.1                       1_gnu  
+absl-py                   2.3.1                    pypi_0    pypi
+annotated-types           0.7.0                    pypi_0    pypi
+anthropic                 0.84.0                   pypi_0    pypi
+anyio                     4.9.0                    pypi_0    pypi
+argon2-cffi               23.1.0                   pypi_0    pypi
+argon2-cffi-bindings      21.2.0                   pypi_0    pypi
+arrow                     1.3.0                    pypi_0    pypi
+asttokens                 3.0.0                    pypi_0    pypi
+async-lru                 2.0.5                    pypi_0    pypi
+attrs                     25.3.0                   pypi_0    pypi
+babel                     2.17.0                   pypi_0    pypi
+beautifulsoup4            4.13.4                   pypi_0    pypi
+blas                      1.0                         mkl  
+bleach                    6.2.0                    pypi_0    pypi
+bokeh                     3.4.3                    pypi_0    pypi
+brotli                    1.1.0                hb9d3cd8_2    conda-forge
+brotli-bin                1.1.0                hb9d3cd8_2    conda-forge
+brotli-python             1.0.9            py39h6a678d5_9  
+bzip2                     1.0.8                h5eee18b_6  
+c-ares                    1.34.5               hb9d3cd8_0    conda-forge
+ca-certificates           2025.2.25            h06a4308_0  
+certifi                   2025.1.31          pyhd8ed1ab_0    conda-forge
+cffi                      1.17.1                   pypi_0    pypi
+charset-normalizer        3.3.2              pyhd3eb1b0_0  
+colorcet                  3.1.0                    pypi_0    pypi
+comm                      0.2.2                    pypi_0    pypi
+contourpy                 1.3.0            py39h74842e3_2    conda-forge
+cuda-cudart               12.1.105                      0    nvidia
+cuda-cupti                12.1.105                      0    nvidia
+cuda-libraries            12.1.0                        0    nvidia
+cuda-nvrtc                12.1.105                      0    nvidia
+cuda-nvtx                 12.1.105                      0    nvidia
+cuda-opencl               12.8.90                       0    nvidia
+cuda-runtime              12.1.0                        0    nvidia
+cuda-version              12.8                          3    nvidia
+cycler                    0.12.1             pyhd8ed1ab_1    conda-forge
+cyrus-sasl                2.1.27               h9033bb2_6    conda-forge
+dbus                      1.13.18              hb2f20db_0  
+debugpy                   1.8.14                   pypi_0    pypi
+decorator                 5.2.1                    pypi_0    pypi
+defusedxml                0.7.1                    pypi_0    pypi
+distro                    1.9.0                    pypi_0    pypi
+docstring-parser          0.17.0                   pypi_0    pypi
+einops                    0.8.1                    pypi_0    pypi
+exceptiongroup            1.2.2                    pypi_0    pypi
+executing                 2.2.0                    pypi_0    pypi
+expat                     2.7.1                h6a678d5_0  
+fastjsonschema            2.21.1                   pypi_0    pypi
+ffmpeg                    4.3                  hf484d3e_0    pytorch
+filelock                  3.17.0           py39h06a4308_0  
+fontconfig                2.14.1               h55d465d_3  
+fonttools                 4.57.0           py39h9399b63_0    conda-forge
+fqdn                      1.5.1                    pypi_0    pypi
+freetype                  2.13.3               h4a9f257_0  
+fsspec                    2025.3.2                 pypi_0    pypi
+fvcore                    0.1.5.post20221221          pypi_0    pypi
+giflib                    5.2.2                h5eee18b_0  
+glib                      2.78.4               h6a678d5_0  
+glib-tools                2.78.4               h6a678d5_0  
+gmp                       6.3.0                h6a678d5_0  
+gmpy2                     2.2.1            py39h5eee18b_0  
+gnutls                    3.6.15               he1e5248_0  
+grad-cam                  1.5.5                    pypi_0    pypi
+graphviz                  0.20.3                   pypi_0    pypi
+grpcio                    1.78.0                   pypi_0    pypi
+h11                       0.14.0                   pypi_0    pypi
+hf-xet                    1.1.10                   pypi_0    pypi
+holoviews                 1.20.2                   pypi_0    pypi
+httpcore                  1.0.8                    pypi_0    pypi
+httpx                     0.28.1                   pypi_0    pypi
+huggingface-hub           0.35.3                   pypi_0    pypi
+hvplot                    0.11.2                   pypi_0    pypi
+icu                       73.2                 h59595ed_0    conda-forge
+idna                      3.7              py39h06a4308_0  
+imageio                   2.37.0                   pypi_0    pypi
+imbalanced-learn          0.12.4                   pypi_0    pypi
+importlib-metadata        8.6.1                    pypi_0    pypi
+importlib-resources       6.5.2              pyhd8ed1ab_0    conda-forge
+importlib_resources       6.5.2              pyhd8ed1ab_0    conda-forge
+intel-openmp              2023.1.0         hdb19cb5_46306  
+iopath                    0.1.10                   pypi_0    pypi
+ipykernel                 6.29.5                   pypi_0    pypi
+ipython                   8.18.1                   pypi_0    pypi
+ipython-genutils          0.2.0                    pypi_0    pypi
+ipywidgets                8.1.6                    pypi_0    pypi
+isoduration               20.11.0                  pypi_0    pypi
+jedi                      0.19.2                   pypi_0    pypi
+jinja2                    3.1.6            py39h06a4308_0  
+jiter                     0.13.0                   pypi_0    pypi
+joblib                    1.4.2              pyhd8ed1ab_1    conda-forge
+jpeg                      9e                   h5eee18b_3  
+json5                     0.12.0                   pypi_0    pypi
+jsonpointer               3.0.0                    pypi_0    pypi
+jsonschema                4.23.0                   pypi_0    pypi
+jsonschema-specifications 2024.10.1                pypi_0    pypi
+jupyter                   1.1.1                    pypi_0    pypi
+jupyter-client            8.6.3                    pypi_0    pypi
+jupyter-console           6.6.3                    pypi_0    pypi
+jupyter-contrib-core      0.4.2                    pypi_0    pypi
+jupyter-contrib-nbextensions 0.7.0                    pypi_0    pypi
+jupyter-core              5.7.2                    pypi_0    pypi
+jupyter-events            0.12.0                   pypi_0    pypi
+jupyter-highlight-selected-word 0.2.0                    pypi_0    pypi
+jupyter-lsp               2.2.5                    pypi_0    pypi
+jupyter-nbextensions-configurator 0.6.4                    pypi_0    pypi
+jupyter-server            2.15.0                   pypi_0    pypi
+jupyter-server-terminals  0.5.3                    pypi_0    pypi
+jupyterlab                4.4.0                    pypi_0    pypi
+jupyterlab-pygments       0.3.0                    pypi_0    pypi
+jupyterlab-server         2.27.3                   pypi_0    pypi
+jupyterlab-widgets        3.0.14                   pypi_0    pypi
+keras-visualizer          3.1.2                    pypi_0    pypi
+keyutils                  1.6.1                h166bdaf_0    conda-forge
+kiwisolver                1.4.7            py39h74842e3_0    conda-forge
+krb5                      1.20.1               h81ceb04_0    conda-forge
+lame                      3.100                h7b6447c_0  
+lazy-loader               0.4                      pypi_0    pypi
+lcms2                     2.16                 h92b89f2_1  
+ld_impl_linux-64          2.40                 h12ee557_0  
+lerc                      4.0.0                h6a678d5_0  
+libabseil                 20250127.0      cxx17_hbbce691_0    conda-forge
+libblas                   3.9.0           1_h86c2bf4_netlib    conda-forge
+libbrotlicommon           1.1.0                hb9d3cd8_2    conda-forge
+libbrotlidec              1.1.0                hb9d3cd8_2    conda-forge
+libbrotlienc              1.1.0                hb9d3cd8_2    conda-forge
+libcblas                  3.9.0           8_h3b12eaf_netlib    conda-forge
+libclang13                14.0.6          default_he11475f_2  
+libcublas                 12.1.0.26                     0    nvidia
+libcufft                  11.0.2.4                      0    nvidia
+libcufile                 1.13.1.3                      0    nvidia
+libcups                   2.4.2                h2d74bed_1  
+libcurand                 10.3.9.90                     0    nvidia
+libcurl                   8.12.1               hc9e6f67_0  
+libcusolver               11.4.4.55                     0    nvidia
+libcusparse               12.0.2.55                     0    nvidia
+libdeflate                1.22                 h5eee18b_0  
+libedit                   3.1.20230828         h5eee18b_0  
+libev                     4.33                 hd590300_2    conda-forge
+libffi                    3.4.4                h6a678d5_1  
+libgcc                    14.2.0               h767d61c_2    conda-forge
+libgcc-ng                 14.2.0               h69a702a_2    conda-forge
+libgfortran               14.2.0               h69a702a_2    conda-forge
+libgfortran-ng            14.2.0               h69a702a_2    conda-forge
+libgfortran5              14.2.0               hf1ad2bd_2    conda-forge
+libglib                   2.78.4               hdc74915_0  
+libgomp                   14.2.0               h767d61c_2    conda-forge
+libiconv                  1.16                 h5eee18b_3  
+libidn2                   2.3.4                h5eee18b_0  
+libjpeg-turbo             2.0.0                h9bf148f_0    pytorch
+liblapack                 3.9.0           8_h3b12eaf_netlib    conda-forge
+libllvm14                 14.0.6               hecde1de_4  
+libnghttp2                1.57.0               h2d74bed_0  
+libnpp                    12.0.2.50                     0    nvidia
+libntlm                   1.8                  hb9d3cd8_0    conda-forge
+libnvjitlink              12.1.105                      0    nvidia
+libnvjpeg                 12.1.1.14                     0    nvidia
+libpng                    1.6.39               h5eee18b_0  
+libpq                     17.4                 hdbd6064_0  
+libprotobuf               5.29.3               hc99497a_0  
+libssh2                   1.11.1               h251f7ec_0  
+libstdcxx                 14.2.0               h8f9b012_2    conda-forge
+libstdcxx-ng              14.2.0               h4852527_2    conda-forge
+libtasn1                  4.19.0               h5eee18b_0  
+libtiff                   4.7.0                hde9077f_0  
+libunistring              0.9.10               h27cfd23_0  
+libuuid                   1.41.5               h5eee18b_0  
+libwebp                   1.3.2                h9f374a3_1  
+libwebp-base              1.3.2                h5eee18b_1  
+libxcb                    1.17.0               h8a09558_0    conda-forge
+libxkbcommon              1.8.1                hc4a0caf_0    conda-forge
+libxml2                   2.13.7               hfdd30dd_0  
+libxslt                   1.1.41               h097e994_0  
+linkify-it-py             2.0.3                    pypi_0    pypi
+llvm-openmp               14.0.6               h9e868ea_0  
+lxml                      5.3.2                    pypi_0    pypi
+lz4-c                     1.9.4                h6a678d5_1  
+markdown                  3.8                      pypi_0    pypi
+markdown-it-py            3.0.0                    pypi_0    pypi
+markupsafe                3.0.2            py39h5eee18b_0  
+matplotlib                3.9.4            py39hf3d152e_0    conda-forge
+matplotlib-base           3.9.4            py39h16632d1_0    conda-forge
+matplotlib-inline         0.1.7                    pypi_0    pypi
+mdit-py-plugins           0.4.2                    pypi_0    pypi
+mdurl                     0.1.2                    pypi_0    pypi
+minizip                   4.0.3                hf59b114_0  
+mistune                   3.1.3                    pypi_0    pypi
+mkl                       2023.1.0         h213fc3f_46344  
+mkl-service               2.4.0            py39h5eee18b_2  
+mkl_fft                   1.3.11           py39h5eee18b_0  
+mkl_random                1.2.8            py39h1128e8f_0  
+mpc                       1.3.1                h5eee18b_0  
+mpfr                      4.2.1                h5eee18b_0  
+mpmath                    1.3.0            py39h06a4308_0  
+munkres                   1.1.4              pyh9f0ad1d_0    conda-forge
+mysql                     8.4.0                h721767e_2  
+nbclient                  0.10.2                   pypi_0    pypi
+nbconvert                 7.16.6                   pypi_0    pypi
+nbformat                  5.10.4                   pypi_0    pypi
+ncurses                   6.4                  h6a678d5_0  
+nest-asyncio              1.6.0                    pypi_0    pypi
+nettle                    3.7.3                hbbd107a_1  
+networkx                  3.2.1            py39h06a4308_0  
+notebook                  7.4.0                    pypi_0    pypi
+notebook-shim             0.2.4                    pypi_0    pypi
+nspr                      4.36                 h5888daf_0    conda-forge
+nss                       3.89.1               h6a678d5_0  
+numpy                     1.23.5                   pypi_0    pypi
+nvidia-cublas-cu12        12.4.5.8                 pypi_0    pypi
+nvidia-cuda-cupti-cu12    12.4.127                 pypi_0    pypi
+nvidia-cuda-nvrtc-cu12    12.4.127                 pypi_0    pypi
+nvidia-cuda-runtime-cu12  12.4.127                 pypi_0    pypi
+nvidia-cudnn-cu12         9.1.0.70                 pypi_0    pypi
+nvidia-cufft-cu12         11.2.1.3                 pypi_0    pypi
+nvidia-curand-cu12        10.3.5.147               pypi_0    pypi
+nvidia-cusolver-cu12      11.6.1.9                 pypi_0    pypi
+nvidia-cusparse-cu12      12.3.1.170               pypi_0    pypi
+nvidia-cusparselt-cu12    0.6.2                    pypi_0    pypi
+nvidia-nccl-cu12          2.21.5                   pypi_0    pypi
+nvidia-nvjitlink-cu12     12.4.127                 pypi_0    pypi
+nvidia-nvtx-cu12          12.4.127                 pypi_0    pypi
+ocl-icd                   2.3.2                h5eee18b_1  
+opencv-python             4.11.0.86                pypi_0    pypi
+openh264                  2.1.1                h4ff587b_0  
+openjpeg                  2.5.2                h0d4d230_1  
+openldap                  2.6.5                h389dcaa_0    conda-forge
+openssl                   3.5.0                h7b32b05_0    conda-forge
+overrides                 7.7.0                    pypi_0    pypi
+packaging                 25.0               pyhd8ed1ab_0    conda-forge
+pandas                    2.2.3            py39h3b40f6f_3    conda-forge
+pandocfilters             1.5.1                    pypi_0    pypi
+panel                     1.4.5                    pypi_0    pypi
+param                     2.2.0                    pypi_0    pypi
+parso                     0.8.4                    pypi_0    pypi
+patsy                     1.0.1              pyhd8ed1ab_1    conda-forge
+pcre2                     10.42                hebb0a14_1  
+pexpect                   4.9.0                    pypi_0    pypi
+pillow                    11.1.0           py39hac6e08b_1  
+pip                       25.0             py39h06a4308_0  
+platformdirs              4.3.7                    pypi_0    pypi
+portalocker               3.2.0                    pypi_0    pypi
+prometheus-client         0.21.1                   pypi_0    pypi
+prompt-toolkit            3.0.51                   pypi_0    pypi
+protobuf                  6.33.5                   pypi_0    pypi
+psutil                    7.0.0            py39h8cd3c5a_0    conda-forge
+ptflops                   0.7.5                    pypi_0    pypi
+pthread-stubs             0.4               hb9d3cd8_1002    conda-forge
+ptyprocess                0.7.0                    pypi_0    pypi
+pure-eval                 0.2.3                    pypi_0    pypi
+pycparser                 2.22                     pypi_0    pypi
+pydantic                  2.12.5                   pypi_0    pypi
+pydantic-core             2.41.5                   pypi_0    pypi
+pydicom                   2.4.4                    pypi_0    pypi
+pygments                  2.19.1                   pypi_0    pypi
+pyparsing                 3.2.3              pyhd8ed1ab_1    conda-forge
+pyside6                   6.7.2            py39ha2c6bb1_0  
+pysocks                   1.7.1            py39h06a4308_0  
+python                    3.9.21               he870216_1  
+python-dateutil           2.9.0.post0        pyhff2d567_1    conda-forge
+python-json-logger        3.3.0                    pypi_0    pypi
+python-tzdata             2025.2             pyhd8ed1ab_0    conda-forge
+python_abi                3.9                      2_cp39    conda-forge
+pytorch-cuda              12.1                 ha16c6d3_6    pytorch
+pytorch-mutex             1.0                        cuda    pytorch
+pytz                      2025.2             pyhd8ed1ab_0    conda-forge
+pyviz-comms               3.0.4                    pypi_0    pypi
+pyyaml                    6.0.2            py39h5eee18b_0  
+pyzmq                     26.4.0                   pypi_0    pypi
+qhull                     2020.2               h434a139_5    conda-forge
+qtbase                    6.7.3                hdaa5aa8_0  
+qtdeclarative             6.7.3                h6a678d5_0  
+qtshadertools             6.7.3                h6a678d5_0  
+qtsvg                     6.7.3                he621ea3_0  
+qttools                   6.7.3                h80c7b02_0  
+qtwebchannel              6.7.3                h6a678d5_0  
+qtwebengine               6.7.3                h7abb84b_0  
+qtwebsockets              6.7.3                h6a678d5_0  
+readline                  8.2                  h5eee18b_0  
+referencing               0.36.2                   pypi_0    pypi
+regex                     2025.9.18                pypi_0    pypi
+requests                  2.32.3           py39h06a4308_1  
+rfc3339-validator         0.1.4                    pypi_0    pypi
+rfc3986-validator         0.1.1                    pypi_0    pypi
+rpds-py                   0.24.0                   pypi_0    pypi
+safetensors               0.6.2                    pypi_0    pypi
+scikit-image              0.24.0                   pypi_0    pypi
+scikit-learn              1.6.1            py39h4b7350c_0    conda-forge
+scipy                     1.13.1           py39haf93ffa_0    conda-forge
+seaborn                   0.13.2               hd8ed1ab_3    conda-forge
+seaborn-base              0.13.2             pyhd8ed1ab_3    conda-forge
+send2trash                1.8.3                    pypi_0    pypi
+setuptools                75.8.0           py39h06a4308_0  
+simpleitk                 2.5.3                    pypi_0    pypi
+six                       1.17.0             pyhd8ed1ab_0    conda-forge
+sniffio                   1.3.1                    pypi_0    pypi
+soupsieve                 2.7                      pypi_0    pypi
+sqlite                    3.45.3               h5eee18b_0  
+stack-data                0.6.3                    pypi_0    pypi
+statsmodels               0.14.4           py39hf3d9206_0    conda-forge
+sympy                     1.13.1                   pypi_0    pypi
+tabulate                  0.9.0                    pypi_0    pypi
+tbb                       2021.8.0             hdb19cb5_0  
+tensorboard               2.20.0                   pypi_0    pypi
+tensorboard-data-server   0.7.2                    pypi_0    pypi
+tensorboardx              2.6.4                    pypi_0    pypi
+termcolor                 3.1.0                    pypi_0    pypi
+terminado                 0.18.1                   pypi_0    pypi
+thop                      0.1.1-2209072238          pypi_0    pypi
+threadpoolctl             3.6.0              pyhecae5ae_0    conda-forge
+tifffile                  2024.8.30                pypi_0    pypi
+tinycss2                  1.4.0                    pypi_0    pypi
+tk                        8.6.14               h39e8969_0  
+tokenizers                0.22.1                   pypi_0    pypi
+tomli                     2.2.1                    pypi_0    pypi
+torch                     2.6.0+cu124              pypi_0    pypi
+torchaudio                2.6.0+cu124              pypi_0    pypi
+torchvision               0.21.0+cu124             pypi_0    pypi
+tornado                   6.4.2            py39h8cd3c5a_0    conda-forge
+tqdm                      4.67.1                   pypi_0    pypi
+traitlets                 5.14.3                   pypi_0    pypi
+transformers              4.57.0                   pypi_0    pypi
+triton                    3.2.0                    pypi_0    pypi
+ttach                     0.0.3                    pypi_0    pypi
+types-python-dateutil     2.9.0.20241206           pypi_0    pypi
+typing-extensions         4.15.0                   pypi_0    pypi
+typing-inspection         0.4.2                    pypi_0    pypi
+tzdata                    2025a                h04d1e81_0  
+uc-micro-py               1.0.3                    pypi_0    pypi
+unicodedata2              16.0.0           py39h8cd3c5a_0    conda-forge
+uri-template              1.3.0                    pypi_0    pypi
+urllib3                   2.3.0            py39h06a4308_0  
+wcwidth                   0.2.13                   pypi_0    pypi
+webcolors                 24.11.1                  pypi_0    pypi
+webencodings              0.5.1                    pypi_0    pypi
+websocket-client          1.8.0                    pypi_0    pypi
+werkzeug                  3.1.5                    pypi_0    pypi
+wheel                     0.45.1           py39h06a4308_0  
+widgetsnbextension        4.0.14                   pypi_0    pypi
+xcb-util                  0.4.1                hb711507_2    conda-forge
+xcb-util-cursor           0.1.5                hb9d3cd8_0    conda-forge
+xcb-util-image            0.4.0                hb711507_2    conda-forge
+xcb-util-renderutil       0.3.10               hb711507_0    conda-forge
+xkeyboard-config          2.43                 hb9d3cd8_0    conda-forge
+xorg-libx11               1.8.12               h4f16b4b_0    conda-forge
+xorg-libxau               1.0.12               hb9d3cd8_0    conda-forge
+xorg-libxdmcp             1.1.5                hb9d3cd8_0    conda-forge
+xyzservices               2025.1.0                 pypi_0    pypi
+xz                        5.6.4                h5eee18b_1  
+yacs                      0.1.8                    pypi_0    pypi
+yaml                      0.2.5                h7b6447c_0  
+zipp                      3.21.0             pyhd8ed1ab_1    conda-forge
+zlib                      1.2.13               h5eee18b_1  
+zstd                      1.5.6                hc292b87_0  

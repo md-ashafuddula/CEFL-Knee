@@ -1,0 +1,164 @@
+[preflight] torch=2.6.0+cu124 device=cuda:3 run=medsplit_PFL-KLoRA_FedAvg_s42
+
+$ /home/C00579118/miniconda3/envs/torc_env/bin/python scripts/split_audit.py --config /home/C00579118/Project-Code/FedL/CEFL-Knee2/config/config_medsplit.yaml
+[audit] client_0/axial/train: 1010 entries
+[audit] client_0/axial/tune: 120 entries
+[audit] client_0/coronal/train: 1010 entries
+[audit] client_0/coronal/tune: 120 entries
+[audit] client_0/sagittal/train: 1010 entries
+[audit] client_0/sagittal/tune: 120 entries
+[audit] client_1/sagittal/train: 499 entries
+[audit] client_1/sagittal/tune: 89 entries
+[audit] PASSED
+
+$ /home/C00579118/miniconda3/envs/torc_env/bin/python -u scripts/train_baseline.py --config /home/C00579118/Project-Code/FedL/CEFL-Knee2/results_med/medsplit_PFL-KLoRA_FedAvg_s42/config.yaml --no-resume
+[train_baseline] design=pfl_klora aggregation=fedavg device=cuda:3 run_name=medsplit_PFL-KLoRA_FedAvg_s42
+[2026-12-10 04:25:38] [INFO] [FedServer] registered client_0 planes=['axial', 'coronal', 'sagittal'] train={'axial': 1010, 'coronal': 1010, 'sagittal': 1010} tune={'axial': 120, 'coronal': 120, 'sagittal': 120}
+[2026-12-10 04:25:39] [INFO] [FedServer] registered client_1 planes=['sagittal'] train={'sagittal': 499} tune={'sagittal': 89}
+[2026-12-10 04:25:39] [INFO] [FedServer] [params] per plane model: total=2,738,755 trainable=269,059 shared(communicated)=269,059 private_trainable=0 feature_dim=256
+[2026-12-10 04:25:39] [INFO] [FedServer] Initialized global W0 for plane=axial from client_0; synchronized 1 client(s).
+[2026-12-10 04:25:39] [INFO] [FedServer] Initialized global W0 for plane=coronal from client_0; synchronized 1 client(s).
+[2026-12-10 04:25:39] [INFO] [FedServer] Initialized global W0 for plane=sagittal from client_0; synchronized 2 client(s).
+[2026-12-10 04:25:40] [INFO] [FedServer] Round-0 global initialization complete for planes=['axial', 'coronal', 'sagittal'].
+[2026-12-10 04:27:30] [INFO] [train] [R  0] C0/axial local | loss/epoch=[1.5259, 1.2857] ce=1.4058 steps=2020 drift_rms=1.71e-02
+[2026-12-10 04:29:21] [INFO] [train] [R  0] C0/coronal local | loss/epoch=[1.4226, 1.6342] ce=1.5284 steps=2020 drift_rms=1.51e-02
+[2026-12-10 04:31:11] [INFO] [train] [R  0] C0/sagittal local | loss/epoch=[1.3464, 1.2690] ce=1.3077 steps=2020 drift_rms=1.67e-02
+[2026-12-10 04:32:07] [INFO] [train] [R  0] C1/sagittal local | loss/epoch=[3.8394, 3.7777] ce=3.8086 steps=998 drift_rms=1.09e-02
+[2026-12-10 04:32:19] [INFO] [FedServer] Round   0/39 | TUNE AUC (Abnormal=0.7680, Acl=0.7155, Meniscus=0.7693) | mean=0.7509 (±0.0560 over planes: axi=0.7997, cor=0.6725, sag=0.7806) | tune loss=0.5844 | best tune auc=0.7509 | 399s | comm 8.6 MB
+[2026-12-10 04:34:19] [INFO] [train] [R  1] C0/axial local | loss/epoch=[1.2605, 1.2741] ce=1.2673 steps=2020 drift_rms=1.49e-02
+[2026-12-10 04:36:17] [INFO] [train] [R  1] C0/coronal local | loss/epoch=[1.3696, 1.3419] ce=1.3557 steps=2020 drift_rms=1.58e-02
+[2026-12-10 04:38:08] [INFO] [train] [R  1] C0/sagittal local | loss/epoch=[1.2524, 1.3027] ce=1.2775 steps=2020 drift_rms=1.54e-02
+[2026-12-10 04:39:03] [INFO] [train] [R  1] C1/sagittal local | loss/epoch=[3.8628, 3.5501] ce=3.7064 steps=998 drift_rms=1.16e-02
+[2026-12-10 04:39:14] [INFO] [FedServer] Round   1/39 | TUNE AUC (Abnormal=0.8004, Acl=0.7870, Meniscus=0.7913) | mean=0.7929 (±0.0080 over planes: axi=0.8024, cor=0.7829, sag=0.7935) | tune loss=0.6307 | best tune auc=0.7929 | 415s | comm 8.6 MB
+[2026-12-10 04:41:06] [INFO] [train] [R  2] C0/axial local | loss/epoch=[1.1728, 1.1729] ce=1.1728 steps=2020 drift_rms=1.55e-02
+[2026-12-10 04:42:58] [INFO] [train] [R  2] C0/coronal local | loss/epoch=[1.3059, 1.1955] ce=1.2507 steps=2020 drift_rms=1.46e-02
+[2026-12-10 04:44:50] [INFO] [train] [R  2] C0/sagittal local | loss/epoch=[1.2010, 1.0530] ce=1.1270 steps=2020 drift_rms=1.57e-02
+[2026-12-10 04:45:46] [INFO] [train] [R  2] C1/sagittal local | loss/epoch=[3.3220, 2.6233] ce=2.9726 steps=998 drift_rms=1.40e-02
+[2026-12-10 04:45:56] [INFO] [FedServer] Round   2/39 | TUNE AUC (Abnormal=0.8153, Acl=0.8119, Meniscus=0.7907) | mean=0.8060 (±0.0092 over planes: axi=0.8189, cor=0.8012, sag=0.7979) | tune loss=0.5868 | best tune auc=0.8060 | 402s | comm 8.6 MB
+[2026-12-10 04:47:47] [INFO] [train] [R  3] C0/axial local | loss/epoch=[1.1028, 1.0637] ce=1.0833 steps=2020 drift_rms=1.56e-02
+[2026-12-10 04:49:38] [INFO] [train] [R  3] C0/coronal local | loss/epoch=[1.1743, 1.1169] ce=1.1456 steps=2020 drift_rms=1.52e-02
+[2026-12-10 04:51:29] [INFO] [train] [R  3] C0/sagittal local | loss/epoch=[1.0688, 0.9935] ce=1.0311 steps=2020 drift_rms=1.62e-02
+[2026-12-10 04:52:25] [INFO] [train] [R  3] C1/sagittal local | loss/epoch=[2.3370, 2.4210] ce=2.3790 steps=998 drift_rms=1.22e-02
+[2026-12-10 04:52:36] [INFO] [FedServer] Round   3/39 | TUNE AUC (Abnormal=0.7958, Acl=0.8384, Meniscus=0.7849) | mean=0.8064 (±0.0095 over planes: axi=0.8185, cor=0.7952, sag=0.8054) | tune loss=0.9274 | best tune auc=0.8064 | 400s | comm 8.6 MB
+[2026-12-10 04:54:32] [INFO] [train] [R  4] C0/axial local | loss/epoch=[1.0687, 0.9765] ce=1.0226 steps=2020 drift_rms=1.52e-02
+[2026-12-10 04:56:32] [INFO] [train] [R  4] C0/coronal local | loss/epoch=[1.0434, 0.9517] ce=0.9975 steps=2020 drift_rms=1.51e-02
+[2026-12-10 04:58:25] [INFO] [train] [R  4] C0/sagittal local | loss/epoch=[0.9409, 0.9410] ce=0.9410 steps=2020 drift_rms=1.59e-02
+[2026-12-10 04:59:23] [INFO] [train] [R  4] C1/sagittal local | loss/epoch=[2.3370, 1.6238] ce=1.9804 steps=998 drift_rms=1.16e-02
+[2026-12-10 04:59:34] [INFO] [FedServer] Round   4/39 | TUNE AUC (Abnormal=0.8339, Acl=0.8225, Meniscus=0.7864) | mean=0.8142 (±0.0010 over planes: axi=0.8136, cor=0.8136, sag=0.8156) | tune loss=0.7332 | best tune auc=0.8142 | 417s | comm 8.6 MB
+[2026-12-10 05:01:25] [INFO] [train] [R  5] C0/axial local | loss/epoch=[0.9230, 0.9400] ce=0.9315 steps=2020 drift_rms=1.55e-02
+[2026-12-10 05:03:16] [INFO] [train] [R  5] C0/coronal local | loss/epoch=[0.8928, 0.9427] ce=0.9178 steps=2020 drift_rms=1.50e-02
+[2026-12-10 05:05:07] [INFO] [train] [R  5] C0/sagittal local | loss/epoch=[0.8322, 0.8289] ce=0.8305 steps=2020 drift_rms=1.58e-02
+[2026-12-10 05:06:04] [INFO] [train] [R  5] C1/sagittal local | loss/epoch=[1.8593, 1.4372] ce=1.6482 steps=998 drift_rms=1.16e-02
+[2026-12-10 05:06:15] [INFO] [FedServer] Round   5/39 | TUNE AUC (Abnormal=0.8079, Acl=0.8206, Meniscus=0.7596) | mean=0.7960 (±0.0171 over planes: axi=0.7724, cor=0.8033, sag=0.8124) | tune loss=0.8892 | best tune auc=0.8142 | 401s | comm 8.6 MB
+[2026-12-10 05:08:06] [INFO] [train] [R  6] C0/axial local | loss/epoch=[0.9449, 0.7611] ce=0.8530 steps=2020 drift_rms=1.54e-02
+[2026-12-10 05:09:57] [INFO] [train] [R  6] C0/coronal local | loss/epoch=[0.8155, 0.8018] ce=0.8087 steps=2020 drift_rms=1.51e-02
+[2026-12-10 05:11:48] [INFO] [train] [R  6] C0/sagittal local | loss/epoch=[0.7697, 0.8118] ce=0.7907 steps=2020 drift_rms=1.56e-02
+[2026-12-10 05:12:45] [INFO] [train] [R  6] C1/sagittal local | loss/epoch=[2.4324, 1.5038] ce=1.9681 steps=998 drift_rms=1.17e-02
+[2026-12-10 05:12:57] [INFO] [FedServer] Round   6/39 | TUNE AUC (Abnormal=0.8086, Acl=0.8546, Meniscus=0.7696) | mean=0.8109 (±0.0043 over planes: axi=0.8090, cor=0.8169, sag=0.8070) | tune loss=1.3696 | best tune auc=0.8142 | 401s | comm 8.6 MB
+[2026-12-10 05:14:50] [INFO] [train] [R  7] C0/axial local | loss/epoch=[0.7419, 0.6171] ce=0.6795 steps=2020 drift_rms=1.56e-02
+[2026-12-10 05:16:49] [INFO] [train] [R  7] C0/coronal local | loss/epoch=[0.8771, 0.6980] ce=0.7875 steps=2020 drift_rms=1.51e-02
+[2026-12-10 05:18:42] [INFO] [train] [R  7] C0/sagittal local | loss/epoch=[0.7713, 0.6722] ce=0.7217 steps=2020 drift_rms=1.54e-02
+[2026-12-10 05:19:44] [INFO] [train] [R  7] C1/sagittal local | loss/epoch=[1.6249, 1.1133] ce=1.3691 steps=998 drift_rms=1.15e-02
+[2026-12-10 05:19:56] [INFO] [FedServer] Round   7/39 | TUNE AUC (Abnormal=0.8062, Acl=0.8173, Meniscus=0.7684) | mean=0.7973 (±0.0212 over planes: axi=0.8001, cor=0.7700, sag=0.8218) | tune loss=1.0735 | best tune auc=0.8142 | 419s | comm 8.6 MB
+[2026-12-10 05:22:00] [INFO] [train] [R  8] C0/axial local | loss/epoch=[0.5761, 0.5631] ce=0.5696 steps=2020 drift_rms=1.55e-02
+[2026-12-10 05:24:04] [INFO] [train] [R  8] C0/coronal local | loss/epoch=[0.6619, 0.5731] ce=0.6175 steps=2020 drift_rms=1.47e-02
+[2026-12-10 05:26:08] [INFO] [train] [R  8] C0/sagittal local | loss/epoch=[0.6705, 0.7084] ce=0.6895 steps=2020 drift_rms=1.51e-02
+[2026-12-10 05:27:12] [INFO] [train] [R  8] C1/sagittal local | loss/epoch=[2.0549, 1.0024] ce=1.5286 steps=998 drift_rms=1.20e-02
+[2026-12-10 05:27:23] [INFO] [FedServer] Round   8/39 | TUNE AUC (Abnormal=0.8191, Acl=0.8308, Meniscus=0.7657) | mean=0.8052 (±0.0065 over planes: axi=0.8020, cor=0.7994, sag=0.8142) | tune loss=1.5690 | best tune auc=0.8142 | 447s | comm 8.6 MB
+[2026-12-10 05:29:24] [INFO] [train] [R  9] C0/axial local | loss/epoch=[0.5869, 0.6099] ce=0.5984 steps=2020 drift_rms=1.51e-02
+[2026-12-10 05:31:20] [INFO] [train] [R  9] C0/coronal local | loss/epoch=[0.5673, 0.5713] ce=0.5693 steps=2020 drift_rms=1.52e-02
+[2026-12-10 05:33:14] [INFO] [train] [R  9] C0/sagittal local | loss/epoch=[0.5898, 0.5196] ce=0.5547 steps=2020 drift_rms=1.50e-02
+[2026-12-10 05:34:11] [INFO] [train] [R  9] C1/sagittal local | loss/epoch=[2.3254, 1.4009] ce=1.8632 steps=998 drift_rms=1.15e-02
+[2026-12-10 05:34:21] [INFO] [FedServer] Round   9/39 | TUNE AUC (Abnormal=0.8224, Acl=0.8363, Meniscus=0.7803) | mean=0.8130 (±0.0199 over planes: axi=0.8310, cor=0.7852, sag=0.8227) | tune loss=1.6678 | best tune auc=0.8142 | 417s | comm 8.6 MB
+[2026-12-10 05:34:21] [INFO] [FedServer] Early stopping triggered: no improvement for 5 consecutive rounds. Best auc=0.8142 at round 4.
+Run summary:
+{
+  "run_name": "medsplit_PFL-KLoRA_FedAvg_s42",
+  "design": "pfl_klora",
+  "aggregation": "fedavg",
+  "tasks": [
+    "abnormal",
+    "acl",
+    "meniscus"
+  ],
+  "num_rounds": 40,
+  "rounds_run": 10,
+  "seed": 42,
+  "selection_split": "tune",
+  "selection_metric": "auc",
+  "best_round": 4,
+  "best_tune_mean_auc": 0.8142461034450871,
+  "best_tune_mean_loss": 0.7331697742144266,
+  "last_round_tune_mean_auc": 0.8129710606402543,
+  "last_round_per_task_tune_auc": {
+    "abnormal": 0.822351710742567,
+    "acl": 0.8362908159075406,
+    "meniscus": 0.7802706552706553
+  },
+  "total_comm_MB": 86.09888,
+  "avg_comm_mb_per_round": 8.609888
+}
+
+$ /home/C00579118/miniconda3/envs/torc_env/bin/python -u scripts/test_mrnet.py --config /home/C00579118/Project-Code/FedL/CEFL-Knee2/results_med/medsplit_PFL-KLoRA_FedAvg_s42/config.yaml --run-name medsplit_PFL-KLoRA_FedAvg_s42
+[2026-12-10 05:34:26] [INFO] [test_mrnet] Loading checkpoint: /data/c00579118/Dataset-List/FedLKneePartition/5_med_split/iid_acl/checkpoints_medsplit_test/medsplit_PFL-KLoRA_FedAvg_s42/best_auc.pt
+[2026-12-10 05:34:31] [INFO] [test_mrnet] Loaded models for 2 clients
+[2026-12-10 05:34:31] [INFO] [test_mrnet]   valid[axial]: 120 cases
+[2026-12-10 05:34:31] [INFO] [test_mrnet]   valid[coronal]: 120 cases
+[2026-12-10 05:34:31] [INFO] [test_mrnet]   valid[sagittal]: 120 cases
+[2026-12-10 05:34:31] [INFO] [test_mrnet] Evaluating each client on each valid plane...
+[2026-12-10 05:34:35] [INFO] [test_mrnet]   client_0/axial: mean AUC=0.8168  [abnormal=0.8884, acl=0.8056, meniscus=0.7564]  n=120.0
+[2026-12-10 05:34:37] [INFO] [test_mrnet]   client_0/coronal: mean AUC=0.8172  [abnormal=0.7920, acl=0.8634, meniscus=0.7961]  n=120.0
+[2026-12-10 05:34:39] [INFO] [test_mrnet]   client_0/sagittal: mean AUC=0.8624  [abnormal=0.9305, acl=0.9470, meniscus=0.7098]  n=120.0
+[2026-12-10 05:34:42] [INFO] [test_mrnet]   client_1/sagittal: mean AUC=0.8624  [abnormal=0.9305, acl=0.9470, meniscus=0.7098]  n=120.0
+[2026-12-10 05:34:42] [INFO] [test_mrnet] client_0: mean AUC=0.8321 across 3 plane(s)  [abnormal=0.8703, acl=0.8720, meniscus=0.7541]
+[2026-12-10 05:34:42] [INFO] [test_mrnet] client_1: mean AUC=0.8624 across 1 plane(s)  [abnormal=0.9305, acl=0.9470, meniscus=0.7098]
+[2026-12-10 05:34:42] [INFO] [test_mrnet] 
+[2026-12-10 05:34:42] [INFO] [test_mrnet] ------------------------------------------------------------
+[2026-12-10 05:34:42] [INFO] [test_mrnet] PER-CLIENT FUSION (every client with >=2 planes, not just full-plane ones)
+[2026-12-10 05:34:42] [INFO] [test_mrnet] ------------------------------------------------------------
+[2026-12-10 05:34:57] [INFO] [test_mrnet]   [mrnet_valid, fused] client_0: mean=0.8916  [abnormal=0.9432, acl=0.9363, meniscus=0.7952]
+[2026-12-10 05:34:57] [INFO] [test_mrnet]   client_1: fewer than 2 planes -- fusion is a no-op here, skipped.
+[2026-12-10 05:34:57] [INFO] [test_mrnet] 
+[2026-12-10 05:34:57] [INFO] [test_mrnet] ------------------------------------------------------------
+[2026-12-10 05:34:57] [INFO] [test_mrnet] MRNet internal (fused) — across-client summary (Mean +/- SD across 1 clients)
+[2026-12-10 05:34:57] [INFO] [test_mrnet] ------------------------------------------------------------
+[2026-12-10 05:34:57] [INFO] [test_mrnet]   Avg AUC   = 0.8916 +/- 0.0000 (n=1)
+[2026-12-10 05:34:57] [INFO] [test_mrnet]   abnormal = 0.9432 +/- 0.0000 (n=1)
+[2026-12-10 05:34:57] [INFO] [test_mrnet]   acl      = 0.9363 +/- 0.0000 (n=1)
+[2026-12-10 05:34:57] [INFO] [test_mrnet]   meniscus = 0.7952 +/- 0.0000 (n=1)
+[2026-12-10 05:34:57] [INFO] [test_mrnet] Wrote ./results_med/medsplit_PFL-KLoRA_FedAvg_s42/mrnet_valid/mrnet_eval_summary.json
+
+$ /home/C00579118/miniconda3/envs/torc_env/bin/python -u scripts/test_rijeka.py --config /home/C00579118/Project-Code/FedL/CEFL-Knee2/results_med/medsplit_PFL-KLoRA_FedAvg_s42/config.yaml --run-name medsplit_PFL-KLoRA_FedAvg_s42
+[2026-12-10 05:35:01] [INFO] [test_rijeka] Loading checkpoint: /data/c00579118/Dataset-List/FedLKneePartition/5_med_split/iid_acl/checkpoints_medsplit_test/medsplit_PFL-KLoRA_FedAvg_s42/best_auc.pt
+[2026-12-10 05:35:06] [INFO] [test_rijeka] Loaded 2 clients from checkpoint
+[2026-12-10 05:35:06] [INFO] [test_rijeka] Building Rijeka loaders...
+[2026-12-10 05:35:06] [INFO] [test_rijeka]   rijeka[sagittal]: 148 cases
+[2026-12-10 05:35:06] [INFO] [test_rijeka] Evaluating each client on Rijeka per plane (no adaptation)...
+[2026-12-10 05:35:10] [INFO] [test_rijeka]   client_0/sagittal: mean AUC=0.8959  [abnormal=N/A(masked), acl=0.8959, meniscus=N/A(masked)]  n=148.0
+[2026-12-10 05:35:13] [INFO] [test_rijeka]   client_1/sagittal: mean AUC=0.8959  [abnormal=N/A(masked), acl=0.8959, meniscus=N/A(masked)]  n=148.0
+[2026-12-10 05:35:13] [INFO] [test_rijeka] client_0: mean AUC=0.8959 across 1 plane(s)  [abnormal=N/A(masked), acl=0.8959, meniscus=N/A(masked)]
+[2026-12-10 05:35:13] [INFO] [test_rijeka] client_1: mean AUC=0.8959 across 1 plane(s)  [abnormal=N/A(masked), acl=0.8959, meniscus=N/A(masked)]
+[2026-12-10 05:35:13] [INFO] [test_rijeka] 
+[2026-12-10 05:35:13] [INFO] [test_rijeka] ------------------------------------------------------------
+[2026-12-10 05:35:13] [INFO] [test_rijeka] Rijeka external (per-plane, non-fused) — across-client summary (Mean +/- SD across 2 clients)
+[2026-12-10 05:35:13] [INFO] [test_rijeka] ------------------------------------------------------------
+[2026-12-10 05:35:13] [INFO] [test_rijeka]   Avg AUC   = 0.8959 +/- 0.0000 (n=2)
+[2026-12-10 05:35:13] [INFO] [test_rijeka]   abnormal = N/A
+[2026-12-10 05:35:13] [INFO] [test_rijeka]   acl      = 0.8959 +/- 0.0000 (n=2)
+[2026-12-10 05:35:13] [INFO] [test_rijeka]   meniscus = N/A
+[2026-12-10 05:35:13] [INFO] [test_rijeka] 
+[2026-12-10 05:35:13] [INFO] [test_rijeka] ------------------------------------------------------------
+[2026-12-10 05:35:13] [INFO] [test_rijeka] PER-CLIENT RIJEKA FUSION (every client with >=2 MRNet planes)
+[2026-12-10 05:35:13] [INFO] [test_rijeka] ------------------------------------------------------------
+[2026-12-10 05:35:24] [INFO] [test_rijeka]   [rijeka_valid, fused] client_0: mean=0.8959  [abnormal=N/A(masked), acl=0.8959, meniscus=N/A(masked)]
+[2026-12-10 05:35:24] [INFO] [test_rijeka]   client_1: fewer than 2 planes or no sagittal -- fusion against Rijeka is a no-op here, skipped.
+[2026-12-10 05:35:24] [INFO] [test_rijeka] 
+[2026-12-10 05:35:24] [INFO] [test_rijeka] ------------------------------------------------------------
+[2026-12-10 05:35:24] [INFO] [test_rijeka] Rijeka external (fused) — across-client summary (Mean +/- SD across 1 clients)
+[2026-12-10 05:35:24] [INFO] [test_rijeka] ------------------------------------------------------------
+[2026-12-10 05:35:24] [INFO] [test_rijeka]   Avg AUC   = 0.8959 +/- 0.0000 (n=1)
+[2026-12-10 05:35:24] [INFO] [test_rijeka]   abnormal = N/A
+[2026-12-10 05:35:24] [INFO] [test_rijeka]   acl      = 0.8959 +/- 0.0000 (n=1)
+[2026-12-10 05:35:24] [INFO] [test_rijeka]   meniscus = N/A
+[2026-12-10 05:35:24] [INFO] [test_rijeka] Wrote ./results_med/medsplit_PFL-KLoRA_FedAvg_s42/rijeka_eval/rijeka_eval_summary.json
+[complete] pipeline finished
