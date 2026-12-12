@@ -205,11 +205,11 @@ client_4        0.7725      0.1852      0.3280
 client_5        0.8351      0.1968      0.2819
 
 [OK] partition_summary.json matches label_distribution.json (same train/tune counts in every plane).
-(torc_env) c00579118@liclambda1:~/Project-Code/FedL/KneeMRI-FedLSplit/KneeMRI-FedSplit$ 
+Project-Code/FedL/KneeMRI-FedLSplit/KneeMRI-FedSplit$ 
 
 ### C4 Label-stratified IID
 /Project-Code/FedL/KneeMRI-FedLSplit/KneeMRI-FedSplit$ python partition_info.py \
->     --dir /data/c00579118/Dataset-List/FedLKneePartition/1_1_strat_legacy_iidstrat_fp/iid_acl42
+>     --dir /Dataset-List/FedLKneePartition/1_1_strat_legacy_iidstrat_fp/iid_acl42
 1. Samples per client (unique exams; each has all planes)
 client      train   tune  total
 client_0      253     31    284
@@ -244,7 +244,7 @@ meniscus      0.11    3   0.991                 1.3
 ### C2 Label-stratified IID with plane heterogeneity
 
 /Project-Code/FedL/KneeMRI-FedLSplit/KneeMRI-FedSplit$ python partition_info.py \
->     --dir /data/c00579118/Dataset-List/FedLKneePartition/1_2_c2_legacy_iid_ph/iid_acl42
+>     --dir /Dataset-List/FedLKneePartition/1_2_c2_legacy_iid_ph/iid_acl42
 1. Samples per client (unique exams; each has all planes)
 client      train   tune  total
 client_0      505     59    564
@@ -272,7 +272,7 @@ meniscus      0.00    1   1.000                 0.1
 
 ### MedSplit
 /Project-Code/FedL/KneeMRI-FedLSplit/KneeMRI-FedSplit$ python partition_info.py \
->     --dir /data/c00579118/Dataset-List/FedLKneePartition/5_med_split/iid_acl
+>     --dir /Dataset-List/FedLKneePartition/5_med_split/iid_acl
 1. Samples per client (unique exams; each has all planes)
 client      train   tune  total
 client_0     1010    120   1130
