@@ -156,7 +156,7 @@ python scripts/summarize.py --results-dir <results-dir> --expect-seeds 3
 
 ## Baseline adaptation and reimplemented
 
-The ELNet implementation is adapted from [Maxwell Tsai's ELNet repository](https://github.com/mxtsai/ELNet). The source identifies the original license as GNU AGPL-3.0.
+The ELNet implementation is adapted from [Maxwell Tsai's ELNet repository](https://github.com/mxtsai/ELNet). The source identifies the original license as GNU AGPL-3.0. Thanks to ELNet contributors.
 
 
 ## 7. Generate final summary across seeds
@@ -174,7 +174,7 @@ The summary reports tune AUC, valid fusion/backbone AUC, Rijeka results, communi
 
 ### C6 Label-stratified IID
 /Project-Code/FedL/KneeMRI-FedLSplit/KneeMRI-FedSplit$ python Partition_info.py \
->         --dir /data/c00579118/Dataset-List/FedLKneePartition/1_1_legacy_iid_fp_c6/iid_acl42
+>         --dir /Dataset-List/FedLKneePartition/1_1_legacy_iid_fp_c6/iid_acl42
 1. Samples per client (unique exams; each has all planes)
 client      train   tune  total
 client_0      169     20    189
